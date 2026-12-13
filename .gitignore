@@ -1,0 +1,15 @@
+/.idea
+/.vscode
+
+*.log
+
+.env
+
+# 安装向导生成的标记（不纳入版本库）
+/config/install.lock
+
+# 运行时缓存/日志
+/runtime/*
+!/runtime/.gitkeep
+/public/runtime/*
+/public/log/*
